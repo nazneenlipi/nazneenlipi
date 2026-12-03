@@ -40,7 +40,7 @@
 
 ## 💼 Experience
 
-- **XIIA** — Software Engineer *(June 2025 – November 2026)*
+- **XIIA** — Software Engineer *(June 2025 – December 2026)*
 - **Longbitz** — Frontend Developer *(Internship)*
 - **Pii Marketer** — Frontend Developer *(Internship)*
 
